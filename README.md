@@ -1,4 +1,4 @@
-# awesome-semantickernel
+﻿# awesome-semantickernel
  Awesome list of tools and projects with the awesome semantic kernel framework
 
  > Curated list of tools and projects using semantic kernel.
@@ -99,6 +99,7 @@ and encourage developers to use them for their own applications. This hackathon 
 - [KernelMemory.StructRAG](https://github.com/kbeaugrand/KernelMemory.StructRAG)Microsoft's Kernel Memory StructRAG implementation
 - [EFCore.SqlServer.VectorSearch](https://github.com/efcore/EFCore.SqlServer.VectorSearch)
 - [generative-ai](https://github.com/mscraftsman/generative-ai) Access and integrate the Gemini API into your .NET applications. The packages support both Google AI Studio and Google Cloud Vertex AI
+- [SemanticKernel.Connectors.Google.GeminiDotnet](https://github.com/Cozmopolit/CITT-OIDDA/tree/main/SemanticKernel.Connectors.GeminiDotnet) Semantic Kernel connector for Google Gemini using the official Google.Cloud.AIPlatform.V1 SDK - supports chat completion, streaming, and function calling
 
 ## Planners
 sequences of actions that Semantic Kernel can execute to achieve a goal, such as booking a flight or writing some content.
