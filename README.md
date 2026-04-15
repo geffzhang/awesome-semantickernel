@@ -99,6 +99,7 @@ and encourage developers to use them for their own applications. This hackathon 
 - [KernelMemory.StructRAG](https://github.com/kbeaugrand/KernelMemory.StructRAG)Microsoft's Kernel Memory StructRAG implementation
 - [EFCore.SqlServer.VectorSearch](https://github.com/efcore/EFCore.SqlServer.VectorSearch)
 - [generative-ai](https://github.com/mscraftsman/generative-ai) Access and integrate the Gemini API into your .NET applications. The packages support both Google AI Studio and Google Cloud Vertex AI
+- [ShopSavvy](https://github.com/shopsavvy/semantic-kernel-shopsavvy) Semantic Kernel plugin for product search and price comparison across thousands of retailers
 
 ## Planners
 sequences of actions that Semantic Kernel can execute to achieve a goal, such as booking a flight or writing some content.
