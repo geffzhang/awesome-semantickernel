@@ -335,6 +335,7 @@ profiles that define the preferences and personality of Semantic Kernel, such as
 - [Add AI to Your .NET Apps Easily with Prompty](https://devblogs.microsoft.com/dotnet/add-ai-to-your-dotnet-apps-easily-with-prompty/?WT.mc_id=academic-00000-brunocapuano)
 - [Introducing new Ollama Connector for Local Models](https://devblogs.microsoft.com/semantic-kernel/introducing-new-ollama-connector-for-local-models/)
 - [How to create a GenAI agent using Semantic Kernel](https://www.nearform.com/digital-community/how-to-create-a-genai-agent-using-semantic-kernel/)
+- [Add live web search to a Semantic Kernel agent (x402 pay-per-call)](https://superhighway.walls.sh/guides/web-search-semantic-kernel) Step-by-step guide to adding live web search to a Python Semantic Kernel agent: MCPStdioPlugin for autonomous x402 USDC payments, or @kernel_function plugin class with a free API key.
 
 ### Books
 - [Microsoft Semantic Kernel in Action](https://www.manning.com/books/microsoft-semantic-kernel-in-action)
