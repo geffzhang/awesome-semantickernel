@@ -117,6 +117,7 @@ profiles that define the preferences and personality of Semantic Kernel, such as
 - [A cli chatroom for AutoGen agents](https://github.com/LittleLittleCloud/Agent-ChatRoom)
 
 ## Open Source Projects
+- [IronClaw](https://github.com/IronSecCo/ironclaw): security-hardened sandbox for untrusted, model-generated code. Expose `sandboxed_shell` as a Semantic Kernel `@kernel_function` so agent code runs with no network, no host filesystem, and no Docker socket. [Semantic Kernel example](https://github.com/IronSecCo/ironclaw/tree/main/examples/integrations/semantic-kernel)
 - [Copilot Chat Sample Application](https://github.com/microsoft/chat-copilot):This is an enriched intelligence app, with multiple dynamic components including command messages, user intent, and memories
 - [ TypeChat.NET brings the ideas of TypeChat to .NET](https://github.com/microsoft/typechat.net) TypeChat.NET provides cross platform libraries that help you build natural language interfaces with language models using strong types, type validation and simple type safe programs (plans).
 - [Conversational Speaker](https://github.com/microsoft/conversational-speaker): uses a Raspberry Pi (or desktop) to enable spoken conversation with OpenAI large language models. This implementation listens to speech, processes the conversation through the OpenAI service, and responds back.
