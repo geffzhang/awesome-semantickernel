@@ -99,6 +99,7 @@ and encourage developers to use them for their own applications. This hackathon 
 - [KernelMemory.StructRAG](https://github.com/kbeaugrand/KernelMemory.StructRAG)Microsoft's Kernel Memory StructRAG implementation
 - [EFCore.SqlServer.VectorSearch](https://github.com/efcore/EFCore.SqlServer.VectorSearch)
 - [generative-ai](https://github.com/mscraftsman/generative-ai) Access and integrate the Gemini API into your .NET applications. The packages support both Google AI Studio and Google Cloud Vertex AI
+- [mind-semantic-kernel](https://github.com/theastraway/mind-semantic-kernel) Long-term memory for Semantic Kernel agents: loads the MIND memory tools into a Python agent as an MCP plugin, with tests and a live remember-then-recall check
 
 ## Planners
 sequences of actions that Semantic Kernel can execute to achieve a goal, such as booking a flight or writing some content.
